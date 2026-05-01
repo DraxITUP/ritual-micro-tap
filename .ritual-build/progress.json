@@ -1,0 +1,62 @@
+{
+  "intent": "build_contract_only",
+  "features": [
+    "native RITUAL faucet game",
+    "single Solidity contract",
+    "single Vite React frontend",
+    "starter gas claim",
+    "backend burner faucet",
+    "donation UI",
+    "no precompiles",
+    "no system contracts"
+  ],
+  "current_phase": 3,
+  "phases": [
+    {
+      "phase": 0,
+      "status": "completed",
+      "description": "Projection finalized for Ritual Micro Tap."
+    },
+    {
+      "phase": 5,
+      "status": "completed",
+      "description": "Created minimal Foundry deployment setup for Ritual testnet without deploying."
+    },
+    {
+      "phase": 3,
+      "status": "completed",
+      "description": "Updated contract, tests, and frontend for Ritual Micro Tap v2."
+    },
+    {
+      "phase": 4,
+      "status": "completed",
+      "description": "Added backend burner faucet API and frontend first-gas request UI."
+    }
+  ],
+  "files_read": [
+    ".codex/skills/ritual-dapp-skills/skills/ritual/SKILL.md",
+    ".codex/skills/ritual-dapp-skills/skills/ritual-meta-inspiration/SKILL.md",
+    ".codex/skills/ritual-dapp-skills/skills/ritual-meta-projection/SKILL.md",
+    ".codex/skills/ritual-dapp-skills/skills/ritual-dapp-overview/SKILL.md",
+    ".codex/skills/ritual-dapp-skills/skills/ritual-dapp-precompiles/SKILL.md",
+    ".codex/skills/ritual-dapp-skills/examples/registry.json",
+    ".codex/skills/ritual-dapp-skills/agents/ritual-dapp-builder.md",
+    ".codex/skills/ritual-dapp-skills/skills/ritual-dapp-contracts/SKILL.md",
+    ".codex/skills/ritual-dapp-skills/skills/ritual-dapp-testing/SKILL.md",
+    ".codex/skills/ritual-dapp-skills/skills/ritual-dapp-deploy/SKILL.md",
+    ".codex/skills/ritual-dapp-skills/skills/ritual-dapp-frontend/SKILL.md",
+    ".codex/skills/ritual-dapp-skills/skills/ritual-dapp-design/SKILL.md"
+  ],
+  "next_file": null,
+  "markers": {
+    "chain_connection": false,
+    "wallet_funded": false,
+    "contract_compiled": false,
+    "contract_deployed": false,
+    "precompile_simulated": false,
+    "precompile_settled": false,
+    "frontend_renders": false,
+    "frontend_connects": false,
+    "e2e_complete": false
+  }
+}

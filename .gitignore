@@ -1,0 +1,9 @@
+.env
+node_modules
+frontend/.env
+backend/.env
+backend/data
+contracts/broadcast
+contracts/cache
+contracts/out
+.codex/
